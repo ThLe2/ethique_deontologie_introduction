@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Introduction — Éthique et déontologie</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Éthique et déontologie <span>/</span> Introduction</div><h1>Bienvenue dans le parcours</h1><p class="sous">Objectifs, déroulé et mode d&#39;emploi</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="ETHIQUE_Introduction_parcours.pdf" download>⬇ Télécharger la présentation (PDF)</a>
+<h2><span class="num">1 ·</span>Pourquoi ce parcours</h2>
+<div class="carte">
+<p>Un conseiller en banque, en assurance ou en crédit manie l'argent et les informations de ses clients. La confiance repose sur des règles : dire la vérité, conseiller dans l'intérêt du client, refuser les avantages qui achètent une décision, repérer l'argent sale. Ce parcours vous les fait pratiquer à partir de situations réelles.</p>
+<div class="enc ci"><span class="t">CERTIFICATION IOBSP</span>Ce parcours prépare aux épreuves de la certification IOBSP sur la déontologie et la lutte contre le blanchiment. Il prolonge le module 5 des savoirs généraux IOBSP, avec le même vocabulaire et les mêmes règles.</div>
+</div>
+<h2><span class="num">2 ·</span>Ce que vous saurez faire</h2>
+<div class="carte">
+<table><thead><tr><th>Module</th><th>À la fin, vous saurez…</th></tr></thead><tbody>
+<tr><td>1 · La déontologie du conseiller</td><td>Informer avant toute prestation, conseiller, mettre en garde, déconseiller et protéger le secret.</td></tr>
+<tr><td>2 · La déontologie vis-à-vis du client</td><td>Gérer un conflit d'intérêts, protéger les données, détecter la fragilité, traiter une réclamation.</td></tr>
+<tr><td>3 · La lutte contre la corruption</td><td>Qualifier une corruption ou un trafic d'influence, appliquer une politique cadeaux, utiliser le dispositif d'alerte.</td></tr>
+<tr><td>4 · LCB-FT : le cadre et les opérations atypiques</td><td>Reconnaître une typologie de blanchiment et adapter la vigilance au risque.</td></tr>
+<tr><td>5 · LCB-FT : les dispositifs</td><td>Identifier le client et le bénéficiaire effectif, repérer une PPE, transmettre un soupçon sans le divulguer, appliquer un gel.</td></tr>
+</tbody></table>
+</div>
+<h2><span class="num">3 ·</span>Le déroulé, environ 7 heures</h2>
+<div class="carte">
+<table><thead><tr><th>Étape</th><th>Durée indicative</th></tr></thead><tbody>
+<tr><td>Introduction</td><td>15 min</td></tr>
+<tr><td>Module 1</td><td>1 h 15</td></tr>
+<tr><td>Module 2</td><td>1 h 15</td></tr>
+<tr><td>Module 3</td><td>1 h</td></tr>
+<tr><td>Module 4</td><td>1 h 10</td></tr>
+<tr><td>Module 5</td><td>1 h 10</td></tr>
+<tr><td>Étude de cas transversale</td><td>25 min</td></tr>
+<tr><td>Évaluation finale</td><td>30 min</td></tr>
+</tbody></table>
+<p>Chaque module suit la même séquence : une <b>capsule vidéo</b>, un <b>exemple commenté</b> à corriger, une <b>fiche mémo</b> à télécharger, un <b>exercice</b> en ateliers et un <b>QCM</b>. Les modules 2 et 4 commencent par un court <b>rappel</b> du module précédent, sans support.</p>
+</div>
+<h2><span class="num">4 ·</span>Comment travailler</h2>
+<div class="carte">
+<div class="duo"><div><div class="h">Les bilans à déposer</div>À la fin de chaque exercice, rappel, QCM, de l'étude de cas et de l'évaluation finale, un <b>bilan</b> se télécharge automatiquement. <b>Déposez-le sur la plateforme de formation</b> à l'emplacement prévu : c'est la trace de votre travail.</div><div><div class="h">Les règles du jeu</div>Un seul essai par activité : une fois validées, vos réponses sont figées et la correction s'affiche. Le seuil de réussite des QCM et de l'évaluation finale est de <b>70 %</b>. Lisez chaque correction avant de passer à la suite.</div></div>
+<div class="enc"><span class="t">CONSEIL</span>Gardez les fiches mémo : elles résument tout ce qui tombe à l'examen.</div>
+</div>
+
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+</body></html>
